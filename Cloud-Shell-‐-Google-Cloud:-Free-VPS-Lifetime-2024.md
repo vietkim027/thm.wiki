@@ -1,3 +1,4 @@
+`https://shell.cloud.google.com/?hl=en_US&fromcloudshell=true&show=ide%2Cterminal`
 docker run -p 8080:80 dorowu/ubuntu-desktop-lxde-vnc
 ***
 * Intel(R) Xeon(R) CPU @ 2.20GHz
