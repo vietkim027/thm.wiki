@@ -1,4 +1,4 @@
-docker run -p 8080:80 dorowu/ubuntu-desktop-lxde-vnc
+``docker run -p 8080:80 dorowu/ubuntu-desktop-lxde-vnc
 ***
 Intel(R) Xeon(R) CPU @ 2.20GHz
 | 8GB RAM
