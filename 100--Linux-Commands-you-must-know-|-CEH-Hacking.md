@@ -84,10 +84,10 @@ This command pipes the output of cat /etc/passwd (which lists all users) through
 3. `awk -F: ' != 0 {print }' /etc/passwd`<br>
 This command uses awk to parse the /etc/passwd file, using : as the field separator. It then prints the first field (username) for any line where the third field (user ID) is not 0 (which indicates a disabled user).<br>
 
-#Miscellaneous:
-`crontab -e` : Edits the crontab for the current user.
-`rsync [options] source destination `: Synchronizes files and directories.
-`find / -name "*.txt" -exec grep "keyword" {} ; `: Searches for files and executes a command on them.
-`grep -r "keyword" [directory] `: Recursively searches for a keyword in files.
-`sed 's/old_text/new_text/g' file.txt `: Substitutes text in a file.
-`awk '{print }' file.txt` : Extracts the first field from each line of a file.
+## Miscellaneous:
+`crontab -e` : Edits the crontab for the current user.<br>
+`rsync [options] source destination `: Synchronizes files and directories.<br>
+`find / -name "*.txt" -exec grep "keyword" {} ; `: Searches for files and executes a command on them.<br>
+`grep -r "keyword" [directory] `: Recursively searches for a keyword in files.<br>
+`sed 's/old_text/new_text/g' file.txt `: Substitutes text in a file.<br>
+`awk '{print }' file.txt` : Extracts the first field from each line of a file.<br>
