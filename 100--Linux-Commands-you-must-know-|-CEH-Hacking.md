@@ -11,6 +11,10 @@ More Hacking Tips ► https://bloggeroffer.blogspot.com/ or Hacking Videos ► h
 `lsb_release -a` : This will display information about the operating system, including the distribution name, release codename, and version.<br>
 `uname -r` : to see the kernel version. While this won't tell you the exact distribution, it can give you a clue. Some distributions have specific kernel modifications or versions.<br>
 
+**Advanced:**<br>
+`(cat /proc/version || uname -a ) 2>/dev/null` : Obtain the kernel version information, handling potential file access issues gracefully and suppressing unnecessary error messages<br>
+`(env || set) 2>/dev/null` : Passwords or API keys in the environment variables<br>
+
 ### Ways to determine if your system is 32-bit or 64-bit:<br>
 1. `uname -m`<br>
 * If the output is "x86_64", "amd64", or "aarch64", your system is 64-bit.<br>
