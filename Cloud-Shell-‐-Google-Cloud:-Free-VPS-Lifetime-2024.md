@@ -1,6 +1,7 @@
 https://shell.cloud.google.com/?hl=en_US&fromcloudshell=true&show=ide%2Cterminal
 <br>docker run -p 8080:80 dorowu/ubuntu-desktop-lxde-vnc
 <br>
+Note: If error, change 8080 to 7080<br>
 ![Free-RDP-VPS-google-cloud-shell-VietTube](https://github.com/user-attachments/assets/66439255-5b6f-4baf-a49a-7907ab91bf02)
 ***
 * Intel(R) Xeon(R) CPU @ 2.20GHz
