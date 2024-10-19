@@ -87,7 +87,12 @@ This command uses awk to parse the /etc/passwd file, using : as the field separa
 ## Miscellaneous:
 `crontab -e` : Edits the crontab for the current user.<br>
 `rsync [options] source destination `: Synchronizes files and directories.<br>
-`find / -name "*.txt" -exec grep "keyword" {} ; `: Searches for files and executes a command on them.<br>
-`grep -r "keyword" [directory] `: Recursively searches for a keyword in files.<br>
 `sed 's/old_text/new_text/g' file.txt `: Substitutes text in a file.<br>
 `awk '{print }' file.txt` : Extracts the first field from each line of a file.<br>
+
+## Find (Search)
+`find / -name "*.txt" -exec grep "keyword" {} ; `: Searches for files and executes a command on them.<br>
+If you wanna search Files/Folders that you don't have admin privileges, append "2>/dev/null" at the end of the command.<br>
+`find /etc -iname "*.conf" 2>/dev/null` : Find only .conf files.<br>
+`grep -r "keyword" [directory] `: Recursively searches for a keyword in files.<br>
+`grep -n -R -i "qwerty123" /usr/share/wordlists/ 2>/dev/null` : Search for a string (qwerty123) in a file and display the line number.
