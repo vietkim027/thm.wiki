@@ -50,6 +50,7 @@ More Hacking Tips ► https://bloggeroffer.blogspot.com/ or Hacking Videos ► h
 
 ## File and Directory Permissions:
 `chmod -R 700 /home/user` : Sets the permissions for a directory and its contents to read, write, and execute only for the owner.<br>
+`chmod 777 file.bin` : Allow everyone R, W, E file.bin<br>
 `chown -R root:root /home/user` : Changes the owner and group of a directory and its contents.<br>
 `find / -perm -0002 -print` : Finds files that are writable by the world.<br>
 `find / -perm -0004 -print` : Finds files that are readable by the world.<br>
