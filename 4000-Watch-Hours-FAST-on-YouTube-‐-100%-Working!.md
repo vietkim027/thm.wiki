@@ -1,7 +1,7 @@
 # 4000 Watch Hours FAST on YouTube - 100% Working!
 @Copyright https://bloggeroffer.blogspot.com<br>
-[Make your Own VPS to finish 4000 hours YouTube](https://www.youtube.com/watch?v=jfEE5ftZAfY&t=13s)
-`https://www.youtube.com/watch?v=jfEE5ftZAfY&t=13s`
+[Make your Own VPS to finish 4000 hours YouTube](https://www.youtube.com/watch?v=jfEE5ftZAfY)
+`https://www.youtube.com/watch?v=jfEE5ftZAfY`
 
 Key Features:<br>
 1) Brave Browser<br>
