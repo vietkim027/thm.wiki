@@ -6,4 +6,4 @@
 5. Open Control Panel again, the Uninstall button should be available now
 
 <br>
-More Windows Hacking TIPS ► [https://youtube.com/@giapca](https://youtube.com/@giapca)
+More Windows Hacking TIPS ► https://youtube.com/@giapca
