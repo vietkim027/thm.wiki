@@ -1,4 +1,4 @@
-# Jitbit Macro Recorder 5.9.0.0 Full<br>
+# Jitbit Macro Recorder 5.9.0.0 Full Serial Key<br>
 * `On HAX` / `ENokcYSKQS1XsrhrqKC6j+ieiSJkwolCD9ZBFro59VlmwKz/J4AfCP7+`
 * Or `Pirate` / `C73epCeOI8Gc+GPy6jxnE+WVzbsGwmDmdXyzlBXBtikKvobSFI69Uf7+`
 * Or `RNDD TeaM` / `K93iiV+n4UEEmCMH/r+DGcCB0MIBMGEluWkL+ftsRxjji0nzPCrGCf7+`
