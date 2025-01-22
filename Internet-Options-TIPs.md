@@ -8,7 +8,7 @@ Full command:<br>
 `netsh winhttp set proxy proxy-server="http=myproxy;https=sproxy:88" bypass-list="*.contoso.com"`<br>
 
 Method 2:<br>
-Run CMD As Administrator then type theses commands:<br>
+Run CMD As Administrator then type these commands:<br>
 `Reg add "HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings" /v "ProxyEnable" /t REG_DWORD /d "1" /f`
 <br>
 `Reg add "HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings" /v "ProxyServer" /t REG_SZ /d "http://viet.kim:80" /f`
