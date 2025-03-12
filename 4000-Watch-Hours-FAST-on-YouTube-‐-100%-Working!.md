@@ -11,5 +11,11 @@ Key Features:<br>
 * History & Cache Cleaner - Smart Clean<br>
 * Zenmate VPN
 
+## Bonus
+1) Complete 4000 hours with Playlist
+Create new Playlist then Add some Videos to that Playlist. Final, open playlist then click to "Play all" and click to "Loop playlist" icon.
+
+2) Create a long music or film video then Upload, apply above Playlist Tip.
+
 ***
 More Update YouTube Tips: https://bit.ly/VietTube
