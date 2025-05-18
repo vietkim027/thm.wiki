@@ -8,8 +8,6 @@
 
 Method 2: https://tb.rg-adguard.net/<br>
 Method 3: https://uupdump.net/<br>
-https://tb.rg-adguard.net/public.php
-<br>
 
 ***
 More Windows Hacking Tips
