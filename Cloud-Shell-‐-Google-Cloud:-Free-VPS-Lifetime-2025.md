@@ -11,6 +11,6 @@ Note:
 * 8GB RAM
 * Internet speed: Download 500 Mbps, Upload: 600 Mbps
 ***
-Cloud Shell - Google Cloud: Free VPS Lifetime 2024
+Cloud Shell - Google Cloud: Free VPS Lifetime 2025
 ***
 Contact: https://youtube.com/@giapca
