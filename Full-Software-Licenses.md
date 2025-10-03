@@ -1,3 +1,10 @@
 # UltraISO Version 9.7.6.3860
 Name: UltraISO
 Key: 8608-5A70-EB23-152C
+
+# Goldwave V7.xx
+6VW2BWFSQ
+J5LQMV9FJ
+
+EXW2BWFSQ
+2DEFV3WKD
