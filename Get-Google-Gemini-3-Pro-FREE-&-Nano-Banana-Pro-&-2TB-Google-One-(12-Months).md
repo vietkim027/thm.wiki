@@ -7,6 +7,7 @@
 2️⃣ **Download/Install VPN**
 * Use SurfShark or Proton or HMA or ExpressVPN
 * Fake VPN to 🇻🇳 Việt Nam
+<br>If VN, skip Step 1, 2<br>
 
 3️⃣ **Get Offer on Google**
 <br>Visit https://gemini.google/students then "Get offer"
