@@ -4,7 +4,7 @@ CSUCRR-VX4Z6J-5FL5HN
 For PC:
 https://www.hidemyass.com/en-in/download-vpn-pc
 
-# proxifier Lifetime
+# Proxifier Lifetime
 MUQSX-V2STU-7UKWQ-LCQ20-UMHJL<br>
 SFJK5-M32T7-F3TYJ-07VFK-3L8UV<br>
 6P2QP-JYEHS-WVX32-CRHFU-WVYLE<br>
