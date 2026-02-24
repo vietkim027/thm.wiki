@@ -5,6 +5,8 @@ CSUCRR-VX4Z6J-5FL5HN
 (To 2028)
 For PC:
 https://www.hidemyass.com/en-in/download-vpn-pc
+Or use Update KEY: 
+`https://bit.ly/hma-lifetime`
 
 # Proxifier Lifetime
 MUQSX-V2STU-7UKWQ-LCQ20-UMHJL<br>
