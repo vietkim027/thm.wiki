@@ -98,3 +98,10 @@ If you wanna search Files/Folders that you don't have admin privileges, append "
 `find /etc -iname "*.conf" 2>/dev/null` : Find only .conf files.<br>
 `grep -r "keyword" [directory] `: Recursively searches for a keyword in files.<br>
 `grep -n -R -i "qwerty123" /usr/share/wordlists/ 2>/dev/null` : Search for a string (qwerty123) in a file and display the line number.
+
+# Linux LOG for SOC
+Should `Sudo su:` before<br>
+`/var/log/syslog`: View Linux System Logs (System Events)<br>
+`cat /var/log/syslog | grep CRON`: Filtering CRONjob Logs<br>
+`grep -R -E "auth|login|session" /var/log`: Search for potential logins across all logs (/var/log)<br>
+`cat /var/log/auth.log | grep -E '(passwd|useradd|usermod|userdel)\[': See password change, user deletion, and then privileged user creation<br>
