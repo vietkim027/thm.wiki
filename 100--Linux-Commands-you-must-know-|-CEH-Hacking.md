@@ -26,6 +26,7 @@ More Hacking Tips ► https://bloggeroffer.blogspot.com/ or Hacking Videos ► h
 
 ## System Management:
 `apt-get update && apt-get upgrade` : Updates package lists and installs available updates.<br>
+(Must `sudo su` before)<br>
 `reboot` : Restarts the system.<br>
 `shutdown -h now` : Shuts down the system immediately.<br>
 
