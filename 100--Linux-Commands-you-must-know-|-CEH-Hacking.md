@@ -104,4 +104,4 @@ Should `Sudo su:` before<br>
 `/var/log/syslog`: View Linux System Logs (System Events)<br>
 `cat /var/log/syslog | grep CRON`: Filtering CRONjob Logs<br>
 `grep -R -E "auth|login|session" /var/log`: Search for potential logins across all logs (/var/log)<br>
-`cat /var/log/auth.log | grep -E '(passwd|useradd|usermod|userdel)\[': See password change, user deletion, and then privileged user creation<br>
+`cat /var/log/auth.log | grep -E '(passwd|useradd|usermod|userdel)\['`: See password change, user deletion, and then privileged user creation<br>
