@@ -107,7 +107,7 @@ Should `Sudo su:` before<br>
 `cat /var/log/auth.log | grep -E '(passwd|useradd|usermod|userdel)\['`: See password change, user deletion, and then privileged user creation<br>
 
 # Stabilise the shell (optional but recommended)
-`python3 -c 'import pty; pty.spawn("/bin/bash")'`
+`python3 -c 'import pty; pty.spawn("/bin/bash")'`<br>
 Press Ctrl+Z<br>
-`stty raw -echo; fg`
+`stty raw -echo; fg`<br>
 `export TERM=xterm`
