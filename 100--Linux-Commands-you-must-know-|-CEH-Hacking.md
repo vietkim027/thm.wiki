@@ -105,3 +105,9 @@ Should `Sudo su:` before<br>
 `cat /var/log/syslog | grep CRON`: Filtering CRONjob Logs<br>
 `grep -R -E "auth|login|session" /var/log`: Search for potential logins across all logs (/var/log)<br>
 `cat /var/log/auth.log | grep -E '(passwd|useradd|usermod|userdel)\['`: See password change, user deletion, and then privileged user creation<br>
+
+# Stabilise the shell (optional but recommended)
+`python3 -c 'import pty; pty.spawn("/bin/bash")'`
+Press Ctrl+Z<br>
+`stty raw -echo; fg`
+`export TERM=xterm`
